@@ -1,0 +1,13 @@
+# Entorno virtual
+venv/
+env/
+
+# Variables privadas
+.env
+
+# Archivos temporales
+__pycache__/
+*.pyc
+
+# Configuración de VS Code
+.vscode/
